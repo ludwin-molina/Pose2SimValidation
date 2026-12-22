@@ -28,3 +28,10 @@ dist/
 
 Content/website/index.html
 Content/website/v/
+
+data_root.local
+**/data_root.local
+Data/*
+!Data/README.md
+data/*
+!data/README.md

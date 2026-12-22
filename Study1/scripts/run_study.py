@@ -20,7 +20,7 @@ from export_kinematics import export
 from prepare_session import prepare
 from rerun_mocap_ik import rerun
 from run_pose2sim import run as run_pose
-from study_common import SUBJECTS
+from study_common import SUBJECTS, set_data_root
 from write_report import write_report
 
 
@@ -28,11 +28,14 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Run the Pose2Sim OpenCap validation study.")
     parser.add_argument("--subject", choices=SUBJECTS)
     parser.add_argument("--activity", choices=["squat", "sit_to_stand", "drop_jump", "walking"])
+    parser.add_argument("--data-dir", help="Study1 dataset folder. Overrides data_root.local and Data.")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str]) -> None:
     arguments = parse_args(argv)
+    if arguments.data_dir:
+        set_data_root(arguments.data_dir)
     prepare()
     run_pose(arguments.subject, arguments.activity)
     rerun(arguments.subject, arguments.activity)

@@ -6,7 +6,9 @@ input is a symlink, or a hard link when Windows refuses the symlink.
 
 from __future__ import annotations
 
+import argparse
 import csv
+import sys
 
 import study_python
 
@@ -28,6 +30,7 @@ from study_common import (
     link_file,
     selected_trials,
     session_folder,
+    set_data_root,
     video_source,
 )
 
@@ -176,5 +179,14 @@ def prepare() -> list[dict]:
     return rows
 
 
+def parse_args(argv: list[str]) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Link Study1 videos and write the recording inventory.")
+    parser.add_argument("--data-dir", help="Study1 dataset folder. Overrides data_root.local and Data.")
+    return parser.parse_args(argv)
+
+
 if __name__ == "__main__":
+    arguments = parse_args(sys.argv[1:])
+    if arguments.data_dir:
+        set_data_root(arguments.data_dir)
     prepare()

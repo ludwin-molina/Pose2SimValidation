@@ -33,6 +33,7 @@ from study_common import (
     rmse_mae,
     selected_trials,
     session_folder,
+    set_data_root,
     variability,
 )
 
@@ -529,9 +530,12 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Compute completeness, variability, and reference error.")
     parser.add_argument("--subject", choices=SUBJECTS)
     parser.add_argument("--activity", choices=["squat", "sit_to_stand", "drop_jump", "walking"])
+    parser.add_argument("--data-dir", help="Study1 dataset folder. Overrides data_root.local and Data.")
     return parser.parse_args(argv)
 
 
 if __name__ == "__main__":
     arguments = parse_args(sys.argv[1:])
+    if arguments.data_dir:
+        set_data_root(arguments.data_dir)
     analyze(arguments.subject, arguments.activity)

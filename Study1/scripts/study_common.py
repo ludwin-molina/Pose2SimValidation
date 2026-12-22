@@ -13,7 +13,7 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 STUDY = REPO / "Study1"
-DATASET = Path(r"D:\Data\OpenCapValidation_Dataset")
+STUDY_NAME = "Study1"
 WORK = STUDY / "work"
 RESULTS = STUDY / "results"
 DEMO_CONFIG = REPO / "Pose2Sim" / "Demo_SinglePerson" / "Config.toml"
@@ -83,6 +83,85 @@ ANGLE_META = {
 }
 
 _DLL_DIRECTORIES = []
+_EXPLICIT_DATA_ROOT: Path | None = None
+
+
+def _first_nonempty_line(path: Path) -> str:
+    for line in path.read_text(encoding="utf-8").splitlines():
+        text = line.strip()
+        if text:
+            return text
+    raise ValueError(f"{path} has no data-folder path on its first non-empty line.")
+
+
+def resolve_data_root(
+    explicit: str | Path | None = None,
+    study: str | None = STUDY_NAME,
+) -> Path:
+    """Return the dataset folder for one study.
+
+    Order:
+    1. An explicit folder, when the caller provides one.
+    2. The first non-empty line of <study>/data_root.local, then data_root.local
+       at the repository root. A missing target folder is an error.
+    3. Data or data inside the repository. A study subfolder is used when it exists.
+    """
+    if explicit is not None:
+        path = Path(explicit).expanduser()
+        if not path.is_dir():
+            raise FileNotFoundError(f"The data folder does not exist: {path}")
+        return path.resolve()
+
+    local_files: list[Path] = []
+    if study:
+        local_files.append(REPO / study / "data_root.local")
+    local_files.append(REPO / "data_root.local")
+    for local_file in local_files:
+        if not local_file.is_file():
+            continue
+        folder = Path(_first_nonempty_line(local_file)).expanduser()
+        if not folder.is_dir():
+            raise FileNotFoundError(
+                f"{local_file} points to a folder that does not exist: {folder}"
+            )
+        return folder.resolve()
+
+    for name in ("Data", "data"):
+        candidate = REPO / name
+        if not candidate.is_dir():
+            continue
+        if study:
+            study_candidate = candidate / study
+            if study_candidate.is_dir():
+                return study_candidate.resolve()
+        return candidate.resolve()
+    return (REPO / "Data").resolve()
+
+
+def set_data_root(explicit: str | Path | None = None) -> Path:
+    """Remember an explicit data folder for later dataset_dir() calls."""
+    global _EXPLICIT_DATA_ROOT
+    if explicit is None:
+        _EXPLICIT_DATA_ROOT = None
+        return dataset_dir()
+    _EXPLICIT_DATA_ROOT = resolve_data_root(explicit=explicit, study=STUDY_NAME)
+    return _EXPLICIT_DATA_ROOT
+
+
+def dataset_dir() -> Path:
+    """Dataset folder used by Study1 calculations."""
+    if _EXPLICIT_DATA_ROOT is not None:
+        return _EXPLICIT_DATA_ROOT
+    return resolve_data_root(study=STUDY_NAME)
+
+
+def relative_to_dataset(path: Path) -> str:
+    """Path inside the dataset, without a machine-specific prefix."""
+    resolved = path.resolve()
+    try:
+        return resolved.relative_to(dataset_dir().resolve()).as_posix()
+    except ValueError:
+        return resolved.as_posix()
 
 
 def enable_cuda_dlls() -> None:
@@ -118,7 +197,7 @@ def session_folder(subject: str, dataset_session: str) -> Path:
 
 def video_source(subject: str, dataset_session: str, camera: str, trial: str) -> Path:
     return (
-        DATASET
+        dataset_dir()
         / subject
         / "VideoData"
         / dataset_session
@@ -130,7 +209,7 @@ def video_source(subject: str, dataset_session: str, camera: str, trial: str) ->
 
 def calibration_source(subject: str, dataset_session: str, camera: str) -> Path:
     return (
-        DATASET
+        dataset_dir()
         / subject
         / "VideoData"
         / dataset_session
@@ -141,7 +220,7 @@ def calibration_source(subject: str, dataset_session: str, camera: str) -> Path:
 
 def published_reference_mot(subject: str, trial: str) -> Path:
     """Inverse kinematics shipped with the OpenCap dataset. Drop jumps are cropped."""
-    return DATASET / subject / "OpenSimData" / "Mocap" / "IK" / f"{trial}.mot"
+    return dataset_dir() / subject / "OpenSimData" / "Mocap" / "IK" / f"{trial}.mot"
 
 
 def full_duration_reference_mot(subject: str, trial: str) -> Path:
@@ -158,7 +237,7 @@ def reference_mot(subject: str, trial: str) -> Path:
 
 
 def lai_model(subject: str) -> Path:
-    return DATASET / subject / "OpenSimData" / "Mocap" / "Model" / LAI_NAME
+    return dataset_dir() / subject / "OpenSimData" / "Mocap" / "Model" / LAI_NAME
 
 
 def link_file(source: Path, destination: Path) -> str:
@@ -194,7 +273,7 @@ def avi_info(path: Path) -> tuple[int, int, int, float]:
 
 
 def lowest_trial(subject: str, dataset_session: str, pattern: re.Pattern[str]) -> str | None:
-    camera_dir = DATASET / subject / "VideoData" / dataset_session / "Cam0"
+    camera_dir = dataset_dir() / subject / "VideoData" / dataset_session / "Cam0"
     if not camera_dir.is_dir():
         return None
     matches = []
@@ -273,8 +352,8 @@ def trial_record(subject: str, activity: str, dataset_session: str, trial: str, 
             "fps": fps,
             "width": width,
             "height": height,
-            "extrinsics": str(calibration_source(subject, dataset_session, "Cam0").parent.parent),
-            "reference_mot": "" if activity == "static" else str(reference),
+            "extrinsics": relative_to_dataset(calibration_source(subject, dataset_session, "Cam0").parent.parent),
+            "reference_mot": "" if activity == "static" else relative_to_dataset(reference),
         }
     )
     return record

@@ -29,12 +29,13 @@ study_python.use_study_environment()
 import numpy as np
 
 from study_common import (
-    DATASET,
     SUBJECTS,
+    dataset_dir,
     full_duration_reference_mot,
     published_reference_mot,
     read_mot,
     selected_trials,
+    set_data_root,
 )
 
 SCALED_MODEL = "LaiArnoldModified2017_poly_withArms_weldHand_scaled.osim"
@@ -50,11 +51,11 @@ MAX_WINDOW_RMSE_DEG = 1.0
 
 
 def marker_trc(subject: str, trial: str) -> Path:
-    return DATASET / subject / "MarkerData" / "Mocap" / f"{trial}.trc"
+    return dataset_dir() / subject / "MarkerData" / "Mocap" / f"{trial}.trc"
 
 
 def scaled_lai_model(subject: str) -> Path:
-    return DATASET / subject / "OpenSimData" / "Mocap" / "Model" / SCALED_MODEL
+    return dataset_dir() / subject / "OpenSimData" / "Mocap" / "Model" / SCALED_MODEL
 
 
 def trc_time_range(path: Path) -> tuple[float, float, int]:
@@ -219,10 +220,13 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Recompute cropped marker inverse kinematics.")
     parser.add_argument("--subject", choices=SUBJECTS)
     parser.add_argument("--activity", choices=["squat", "sit_to_stand", "drop_jump", "walking"])
+    parser.add_argument("--data-dir", help="Study1 dataset folder. Overrides data_root.local and Data.")
     return parser.parse_args(argv)
 
 
 if __name__ == "__main__":
     arguments = parse_args(sys.argv[1:])
+    if arguments.data_dir:
+        set_data_root(arguments.data_dir)
     rerun(arguments.subject, arguments.activity)
     sys.exit(0)

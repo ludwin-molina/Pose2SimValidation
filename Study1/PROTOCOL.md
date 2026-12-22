@@ -8,7 +8,7 @@ How do movement task and movement phase affect pose-tracking completeness, withi
 
 ## Participants and recordings
 
-The source dataset is the OpenCap laboratory validation set at `D:\Data\OpenCapValidation_Dataset` (Uhlrich et al., 2023; local copy of the paper: `OpenCap_validation_paper.pdf`; short dataset note: `OpenCap_dataset_notes.txt`). Files in that folder are never copied or moved. Each file Pose2Sim reads is a symbolic link, or a hard link on `D:` if Windows refuses the symlink.
+The source dataset is the OpenCap laboratory validation set (Uhlrich et al., 2023; local copy of the paper: `OpenCap_validation_paper.pdf`; short dataset note: `OpenCap_dataset_notes.txt`). The files belong in `Data`, as described in [Data/README.md](../Data/README.md). Files in that folder are never copied or moved. Each file Pose2Sim reads is a symbolic link, or a hard link if Windows refuses the symlink.
 
 Participants with video are subject2, subject3, subject4, subject5, subject7, subject8, subject9, subject10, and subject11. subject6 shared no videos and is excluded.
 

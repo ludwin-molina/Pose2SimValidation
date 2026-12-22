@@ -8,7 +8,7 @@ The protocol is [Study1/PROTOCOL.md](Study1/PROTOCOL.md). The original conferenc
 
 Nine participants who shared video (subject2–subject5 and subject7–subject11). subject6 has no videos. One normal, motion-capture-synchronized recording per person for the squat, sit-to-stand, drop vertical jump, and walking. Modified trials are not used. Each activity is triangulated with that participant and session's camera extrinsics. `static1` only scales the model.
 
-Videos stay in `D:\Data\OpenCapValidation_Dataset`. The study links them; it does not copy them.
+The analysis reads the Study1 inputs from `Data`. Place those files as described in [Data/README.md](Data/README.md). The study links them; it does not copy them.
 
 ## How to run it
 
