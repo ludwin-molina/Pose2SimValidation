@@ -1,0 +1,4 @@
+Population and activities: 10 individuals performing four activities (squats, sit-to-stand, drop vertical jump, and walking) with varied kinematic patterns.
+Raw data: Marker-based motion capture, ground reaction forces, electromyography from 10 lower-extremity muscles, RGB video from 5 cameras.
+Processed data: OpenSim models, inverse kinematics, inverse dynamics, muscle driven simulations.
+We provide this dataset with and without RGB videos, for file size considerations.

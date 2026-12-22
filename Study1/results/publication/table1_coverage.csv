@@ -1,0 +1,6 @@
+task,participants_video,trials_selected,extrinsics,trials_accuracy,participants_variability,exclusions
+Walking,9,9,Session1 extrinsics,9,0,7× left; 9× right
+Squat,9,9,Session0 extrinsics,9,9,—
+Sit-to-stand,9,9,Session0 extrinsics,9,9,—
+Drop jump,9,9,Session0 extrinsics,9,0,9× within-person variability is not estimated for a single drop jump
+Static trial (scaling only),9,9,Session0 extrinsics,—,—,Not an outcome trial

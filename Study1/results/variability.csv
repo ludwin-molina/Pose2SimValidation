@@ -1,0 +1,553 @@
+subject,activity,trial,phase,angle,side,coordinate,n_cycles,v_theta_deg,v_theta_sensitivity_deg,note
+subject2,squat,squats1,ascent,hip,right,hip_flexion_r,5,2.5583,2.5583,
+subject2,squat,squats1,bottom,hip,right,hip_flexion_r,5,41.3136,41.3136,
+subject2,squat,squats1,descent,hip,right,hip_flexion_r,5,2.531,2.531,
+subject2,squat,squats1,ascent,hip,left,hip_flexion_l,5,2.2409,2.2409,
+subject2,squat,squats1,bottom,hip,left,hip_flexion_l,5,39.9928,39.9928,
+subject2,squat,squats1,descent,hip,left,hip_flexion_l,5,2.3591,2.3591,
+subject2,squat,squats1,ascent,knee,right,knee_angle_r,5,1.8529,1.8529,
+subject2,squat,squats1,bottom,knee,right,knee_angle_r,5,25.7592,25.7592,
+subject2,squat,squats1,descent,knee,right,knee_angle_r,5,3.3023,3.3023,
+subject2,squat,squats1,ascent,knee,left,knee_angle_l,5,1.8872,1.8872,
+subject2,squat,squats1,bottom,knee,left,knee_angle_l,5,25.9706,25.9706,
+subject2,squat,squats1,descent,knee,left,knee_angle_l,5,3.0514,3.0514,
+subject2,squat,squats1,ascent,ankle,right,ankle_angle_r,5,1.6272,1.6272,
+subject2,squat,squats1,bottom,ankle,right,ankle_angle_r,5,4.8162,4.8162,
+subject2,squat,squats1,descent,ankle,right,ankle_angle_r,5,2.0712,2.0712,
+subject2,squat,squats1,ascent,ankle,left,ankle_angle_l,5,1.1056,1.1056,
+subject2,squat,squats1,bottom,ankle,left,ankle_angle_l,5,5.9933,5.9933,
+subject2,squat,squats1,descent,ankle,left,ankle_angle_l,5,1.756,1.756,
+subject2,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,5.5117,5.5117,
+subject2,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,3.3445,3.3445,
+subject2,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,4.6528,4.6528,
+subject2,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,2.8712,2.8712,
+subject2,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,5.6622,5.6622,
+subject2,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,2.8687,2.8687,
+subject2,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,3.6967,3.6967,
+subject2,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,2.8969,2.8969,
+subject2,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,2.2754,2.2754,
+subject2,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.7769,1.7769,
+subject2,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.7441,1.7441,
+subject2,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,1.426,1.426,
+subject2,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,2.081,2.081,
+subject2,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,1.7868,1.7868,
+subject2,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,1.4081,1.4081,
+subject2,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,1.2448,1.2448,
+subject2,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,1.1007,1.1007,
+subject2,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,1.1048,1.1048,
+subject2,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,2.7022,2.7022,
+subject2,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,0.755,0.755,
+subject2,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,0.9964,0.9964,
+subject2,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,1.1284,1.1284,
+subject2,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,2.3978,2.3978,
+subject2,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,0.7131,0.7131,
+subject3,squat,squats1,ascent,hip,right,hip_flexion_r,5,3.3236,3.3236,
+subject3,squat,squats1,bottom,hip,right,hip_flexion_r,5,2.9533,2.9533,
+subject3,squat,squats1,descent,hip,right,hip_flexion_r,5,12.812,12.812,
+subject3,squat,squats1,ascent,hip,left,hip_flexion_l,5,3.277,3.277,
+subject3,squat,squats1,bottom,hip,left,hip_flexion_l,5,3.1227,3.1227,
+subject3,squat,squats1,descent,hip,left,hip_flexion_l,5,14.4246,14.4246,
+subject3,squat,squats1,ascent,knee,right,knee_angle_r,5,3.1504,3.1504,
+subject3,squat,squats1,bottom,knee,right,knee_angle_r,5,2.8258,2.8258,
+subject3,squat,squats1,descent,knee,right,knee_angle_r,5,13.6284,13.6284,
+subject3,squat,squats1,ascent,knee,left,knee_angle_l,5,3.2062,3.2062,
+subject3,squat,squats1,bottom,knee,left,knee_angle_l,5,2.9985,2.9985,
+subject3,squat,squats1,descent,knee,left,knee_angle_l,5,14.8771,14.8771,
+subject3,squat,squats1,ascent,ankle,right,ankle_angle_r,5,1.1311,1.1311,
+subject3,squat,squats1,bottom,ankle,right,ankle_angle_r,5,1.2349,1.2349,
+subject3,squat,squats1,descent,ankle,right,ankle_angle_r,5,4.4488,4.4488,
+subject3,squat,squats1,ascent,ankle,left,ankle_angle_l,5,1.2035,1.2035,
+subject3,squat,squats1,bottom,ankle,left,ankle_angle_l,5,0.9717,0.9717,
+subject3,squat,squats1,descent,ankle,left,ankle_angle_l,5,5.9584,5.9584,
+subject3,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,9.5475,9.5475,
+subject3,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,6.2765,6.2765,
+subject3,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,6.2104,6.2104,
+subject3,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,4.3902,4.3902,
+subject3,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,9.802,9.802,
+subject3,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,6.5447,6.5447,
+subject3,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,5.961,5.961,
+subject3,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,4.3408,4.3408,
+subject3,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,6.6743,6.6743,
+subject3,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,2.0793,2.0793,
+subject3,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.8678,1.8678,
+subject3,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.6298,0.6298,
+subject3,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,7.3004,7.3004,
+subject3,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,1.6836,1.6836,
+subject3,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,1.99,1.99,
+subject3,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.2994,0.2994,
+subject3,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,2.8022,2.8022,
+subject3,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,1.0021,1.0021,
+subject3,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,2.7998,2.7998,
+subject3,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,1.3238,1.3238,
+subject3,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,3.3677,3.3677,
+subject3,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,1.271,1.271,
+subject3,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,2.8803,2.8803,
+subject3,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,1.3846,1.3846,
+subject4,squat,squats1,ascent,hip,right,hip_flexion_r,5,5.4208,5.4208,
+subject4,squat,squats1,bottom,hip,right,hip_flexion_r,5,2.7221,2.7221,
+subject4,squat,squats1,descent,hip,right,hip_flexion_r,5,6.9324,6.9324,
+subject4,squat,squats1,ascent,hip,left,hip_flexion_l,5,5.5197,5.5197,
+subject4,squat,squats1,bottom,hip,left,hip_flexion_l,5,3.1738,3.1738,
+subject4,squat,squats1,descent,hip,left,hip_flexion_l,5,6.9782,6.9782,
+subject4,squat,squats1,ascent,knee,right,knee_angle_r,5,3.1125,3.1125,
+subject4,squat,squats1,bottom,knee,right,knee_angle_r,5,1.805,1.805,
+subject4,squat,squats1,descent,knee,right,knee_angle_r,5,5.256,5.256,
+subject4,squat,squats1,ascent,knee,left,knee_angle_l,5,3.2901,3.2901,
+subject4,squat,squats1,bottom,knee,left,knee_angle_l,5,1.4452,1.4452,
+subject4,squat,squats1,descent,knee,left,knee_angle_l,5,5.0659,5.0659,
+subject4,squat,squats1,ascent,ankle,right,ankle_angle_r,5,1.706,1.706,
+subject4,squat,squats1,bottom,ankle,right,ankle_angle_r,5,0.7618,0.7618,
+subject4,squat,squats1,descent,ankle,right,ankle_angle_r,5,1.7878,1.7878,
+subject4,squat,squats1,ascent,ankle,left,ankle_angle_l,5,1.6687,1.6687,
+subject4,squat,squats1,bottom,ankle,left,ankle_angle_l,5,0.9697,0.9697,
+subject4,squat,squats1,descent,ankle,left,ankle_angle_l,5,2.093,2.093,
+subject4,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,3.88,3.88,
+subject4,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,2.4716,2.4716,
+subject4,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,3.1804,3.1804,
+subject4,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,1.987,1.987,
+subject4,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,3.8271,3.8271,
+subject4,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,2.0107,2.0107,
+subject4,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,2.6321,2.6321,
+subject4,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,1.6816,1.6816,
+subject4,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,3.1475,3.1475,
+subject4,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.883,1.883,
+subject4,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.7612,1.7612,
+subject4,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,1.5144,1.5144,
+subject4,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,3.2924,3.2924,
+subject4,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,2.1255,2.1255,
+subject4,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,2.2394,2.2394,
+subject4,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.8293,0.8293,
+subject4,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,3.8233,3.8233,
+subject4,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,1.2251,1.2251,
+subject4,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,1.6789,1.6789,
+subject4,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,1.3971,1.3971,
+subject4,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,3.5782,3.5782,
+subject4,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,1.2005,1.2005,
+subject4,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,1.6511,1.6511,
+subject4,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,1.0522,1.0522,
+subject4,walking,walking1,stance,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,walking,walking1,swing,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,walking,walking1,stance,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,walking,walking1,swing,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,walking,walking1,stance,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,walking,walking1,swing,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,squat,squats1,ascent,hip,right,hip_flexion_r,6,3.434,3.434,
+subject5,squat,squats1,bottom,hip,right,hip_flexion_r,6,4.1293,4.1293,
+subject5,squat,squats1,descent,hip,right,hip_flexion_r,6,8.2908,8.2908,
+subject5,squat,squats1,ascent,hip,left,hip_flexion_l,6,3.7396,3.7396,
+subject5,squat,squats1,bottom,hip,left,hip_flexion_l,6,4.8589,4.8589,
+subject5,squat,squats1,descent,hip,left,hip_flexion_l,6,8.8703,8.8703,
+subject5,squat,squats1,ascent,knee,right,knee_angle_r,6,4.2027,4.2027,
+subject5,squat,squats1,bottom,knee,right,knee_angle_r,6,1.7027,1.7027,
+subject5,squat,squats1,descent,knee,right,knee_angle_r,6,6.6032,6.6032,
+subject5,squat,squats1,ascent,knee,left,knee_angle_l,6,4.0946,4.0946,
+subject5,squat,squats1,bottom,knee,left,knee_angle_l,6,1.9126,1.9126,
+subject5,squat,squats1,descent,knee,left,knee_angle_l,6,7.6444,7.6444,
+subject5,squat,squats1,ascent,ankle,right,ankle_angle_r,6,1.863,1.863,
+subject5,squat,squats1,bottom,ankle,right,ankle_angle_r,6,1.6385,1.6385,
+subject5,squat,squats1,descent,ankle,right,ankle_angle_r,6,2.6959,2.6959,
+subject5,squat,squats1,ascent,ankle,left,ankle_angle_l,6,1.6769,1.6769,
+subject5,squat,squats1,bottom,ankle,left,ankle_angle_l,6,1.6249,1.6249,
+subject5,squat,squats1,descent,ankle,left,ankle_angle_l,6,3.1907,3.1907,
+subject5,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,14.3866,14.3866,
+subject5,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,1.9124,1.9124,
+subject5,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,5.001,5.001,
+subject5,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,0.9736,0.9736,
+subject5,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,14.688,14.688,
+subject5,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,1.6868,1.6868,
+subject5,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,4.8607,4.8607,
+subject5,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,1.0289,1.0289,
+subject5,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,16.8264,16.8264,
+subject5,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.2037,1.2037,
+subject5,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.136,1.136,
+subject5,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.8513,0.8513,
+subject5,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,16.9953,16.9953,
+subject5,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,1.4387,1.4387,
+subject5,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,1.4871,1.4871,
+subject5,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.6453,0.6453,
+subject5,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,4.6918,4.6918,
+subject5,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,0.8398,0.8398,
+subject5,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,1.1069,1.1069,
+subject5,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,1.4649,1.4649,
+subject5,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,4.5633,4.5633,
+subject5,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,1.0538,1.0538,
+subject5,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,1.1906,1.1906,
+subject5,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,0.9494,0.9494,
+subject5,walking,walking1,stance,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,walking,walking1,swing,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,walking,walking1,stance,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,walking,walking1,swing,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,walking,walking1,stance,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,walking,walking1,swing,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,squat,squats1,ascent,hip,right,hip_flexion_r,5,6.2514,6.2514,
+subject7,squat,squats1,bottom,hip,right,hip_flexion_r,5,2.4542,2.4542,
+subject7,squat,squats1,descent,hip,right,hip_flexion_r,5,7.2155,7.2155,
+subject7,squat,squats1,ascent,hip,left,hip_flexion_l,5,6.466,6.466,
+subject7,squat,squats1,bottom,hip,left,hip_flexion_l,5,2.1326,2.1326,
+subject7,squat,squats1,descent,hip,left,hip_flexion_l,5,7.6575,7.6575,
+subject7,squat,squats1,ascent,knee,right,knee_angle_r,5,6.0852,6.0852,
+subject7,squat,squats1,bottom,knee,right,knee_angle_r,5,1.9441,1.9441,
+subject7,squat,squats1,descent,knee,right,knee_angle_r,5,6.6094,6.6094,
+subject7,squat,squats1,ascent,knee,left,knee_angle_l,5,6.4211,6.4211,
+subject7,squat,squats1,bottom,knee,left,knee_angle_l,5,1.9282,1.9282,
+subject7,squat,squats1,descent,knee,left,knee_angle_l,5,7.2225,7.2225,
+subject7,squat,squats1,ascent,ankle,right,ankle_angle_r,5,2.2954,2.2954,
+subject7,squat,squats1,bottom,ankle,right,ankle_angle_r,5,1.3386,1.3386,
+subject7,squat,squats1,descent,ankle,right,ankle_angle_r,5,2.1295,2.1295,
+subject7,squat,squats1,ascent,ankle,left,ankle_angle_l,5,2.6613,2.6613,
+subject7,squat,squats1,bottom,ankle,left,ankle_angle_l,5,1.9989,1.9989,
+subject7,squat,squats1,descent,ankle,left,ankle_angle_l,5,2.7645,2.7645,
+subject7,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,5.0864,5.0864,
+subject7,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,1.6513,1.6513,
+subject7,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,2.1484,2.1484,
+subject7,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,0.8405,0.8405,
+subject7,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,4.6843,4.6843,
+subject7,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,1.5669,1.5669,
+subject7,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,1.6108,1.6108,
+subject7,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,0.6623,0.6623,
+subject7,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,3.8167,3.8167,
+subject7,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.2343,1.2343,
+subject7,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.2521,1.2521,
+subject7,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.5313,0.5313,
+subject7,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,3.625,3.625,
+subject7,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,0.9622,0.9622,
+subject7,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,0.5839,0.5839,
+subject7,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.4051,0.4051,
+subject7,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,1.7444,1.7444,
+subject7,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,0.812,0.812,
+subject7,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,1.2924,1.2924,
+subject7,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,0.8632,0.8632,
+subject7,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,1.3976,1.3976,
+subject7,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,0.5302,0.5302,
+subject7,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,0.7463,0.7463,
+subject7,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,0.7284,0.7284,
+subject8,squat,squats1,ascent,hip,right,hip_flexion_r,5,9.0224,9.0224,
+subject8,squat,squats1,bottom,hip,right,hip_flexion_r,5,2.4841,2.4841,
+subject8,squat,squats1,descent,hip,right,hip_flexion_r,5,9.0242,9.0242,
+subject8,squat,squats1,ascent,hip,left,hip_flexion_l,5,9.3267,9.3267,
+subject8,squat,squats1,bottom,hip,left,hip_flexion_l,5,2.3908,2.3908,
+subject8,squat,squats1,descent,hip,left,hip_flexion_l,5,9.142,9.142,
+subject8,squat,squats1,ascent,knee,right,knee_angle_r,5,7.3798,7.3798,
+subject8,squat,squats1,bottom,knee,right,knee_angle_r,5,2.4684,2.4684,
+subject8,squat,squats1,descent,knee,right,knee_angle_r,5,7.5404,7.5404,
+subject8,squat,squats1,ascent,knee,left,knee_angle_l,5,7.6629,7.6629,
+subject8,squat,squats1,bottom,knee,left,knee_angle_l,5,2.5079,2.5079,
+subject8,squat,squats1,descent,knee,left,knee_angle_l,5,7.6212,7.6212,
+subject8,squat,squats1,ascent,ankle,right,ankle_angle_r,5,2.2968,2.2968,
+subject8,squat,squats1,bottom,ankle,right,ankle_angle_r,5,1.067,1.067,
+subject8,squat,squats1,descent,ankle,right,ankle_angle_r,5,2.3063,2.3063,
+subject8,squat,squats1,ascent,ankle,left,ankle_angle_l,5,2.2643,2.2643,
+subject8,squat,squats1,bottom,ankle,left,ankle_angle_l,5,0.9666,0.9666,
+subject8,squat,squats1,descent,ankle,left,ankle_angle_l,5,2.4412,2.4412,
+subject8,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,21.094,21.094,
+subject8,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,1.7941,1.7941,
+subject8,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,6.477,6.477,
+subject8,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,1.9514,1.9514,
+subject8,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,21.9738,21.9738,
+subject8,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,1.9651,1.9651,
+subject8,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,6.0453,6.0453,
+subject8,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,1.9127,1.9127,
+subject8,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,19.738,19.738,
+subject8,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.0541,1.0541,
+subject8,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.5864,1.5864,
+subject8,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.1973,0.1973,
+subject8,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,20.6196,20.6196,
+subject8,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,1.0124,1.0124,
+subject8,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,2.2092,2.2092,
+subject8,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.7113,0.7113,
+subject8,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,3.3483,3.3483,
+subject8,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,0.8045,0.8045,
+subject8,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,2.5576,2.5576,
+subject8,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,0.4025,0.4025,
+subject8,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,4.5371,4.5371,
+subject8,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,0.7533,0.7533,
+subject8,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,3.7196,3.7196,
+subject8,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,0.5505,0.5505,
+subject9,squat,squats1,ascent,hip,right,hip_flexion_r,5,5.4279,5.4279,
+subject9,squat,squats1,bottom,hip,right,hip_flexion_r,5,5.6511,5.6511,
+subject9,squat,squats1,descent,hip,right,hip_flexion_r,5,7.7641,7.7641,
+subject9,squat,squats1,ascent,hip,left,hip_flexion_l,5,5.4838,5.4838,
+subject9,squat,squats1,bottom,hip,left,hip_flexion_l,5,5.091,5.091,
+subject9,squat,squats1,descent,hip,left,hip_flexion_l,5,6.9113,6.9113,
+subject9,squat,squats1,ascent,knee,right,knee_angle_r,5,5.9638,5.9638,
+subject9,squat,squats1,bottom,knee,right,knee_angle_r,5,2.1658,2.1658,
+subject9,squat,squats1,descent,knee,right,knee_angle_r,5,3.8489,3.8489,
+subject9,squat,squats1,ascent,knee,left,knee_angle_l,5,6.3376,6.3376,
+subject9,squat,squats1,bottom,knee,left,knee_angle_l,5,1.5329,1.5329,
+subject9,squat,squats1,descent,knee,left,knee_angle_l,5,3.804,3.804,
+subject9,squat,squats1,ascent,ankle,right,ankle_angle_r,5,2.2762,2.2762,
+subject9,squat,squats1,bottom,ankle,right,ankle_angle_r,5,1.0595,1.0595,
+subject9,squat,squats1,descent,ankle,right,ankle_angle_r,5,1.8324,1.8324,
+subject9,squat,squats1,ascent,ankle,left,ankle_angle_l,5,2.6402,2.6402,
+subject9,squat,squats1,bottom,ankle,left,ankle_angle_l,5,1.1917,1.1917,
+subject9,squat,squats1,descent,ankle,left,ankle_angle_l,5,2.2283,2.2283,
+subject9,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,25.6513,25.6513,
+subject9,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,1.3857,1.3857,
+subject9,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,11.7536,11.7536,
+subject9,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,1.5253,1.5253,
+subject9,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,26.2154,26.2154,
+subject9,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,1.5024,1.5024,
+subject9,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,11.0087,11.0087,
+subject9,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,1.6453,1.6453,
+subject9,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,18.5402,18.5402,
+subject9,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.327,1.327,
+subject9,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,2.4643,2.4643,
+subject9,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.5525,0.5525,
+subject9,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,19.749,19.749,
+subject9,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,1.7924,1.7924,
+subject9,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,1.7785,1.7785,
+subject9,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,2.1385,2.1385,
+subject9,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,4.9968,4.9968,
+subject9,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,0.8208,0.8208,
+subject9,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,7.0881,7.0881,
+subject9,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,0.3182,0.3182,
+subject9,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,5.581,5.581,
+subject9,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,0.7749,0.7749,
+subject9,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,7.1938,7.1938,
+subject9,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,0.7897,0.7897,
+subject10,squat,squats1,ascent,hip,right,hip_flexion_r,5,12.5342,12.5342,
+subject10,squat,squats1,bottom,hip,right,hip_flexion_r,5,2.1999,2.1999,
+subject10,squat,squats1,descent,hip,right,hip_flexion_r,5,3.9102,3.9102,
+subject10,squat,squats1,ascent,hip,left,hip_flexion_l,5,12.355,12.355,
+subject10,squat,squats1,bottom,hip,left,hip_flexion_l,5,2.4153,2.4153,
+subject10,squat,squats1,descent,hip,left,hip_flexion_l,5,4.0226,4.0226,
+subject10,squat,squats1,ascent,knee,right,knee_angle_r,5,12.3901,12.3901,
+subject10,squat,squats1,bottom,knee,right,knee_angle_r,5,2.8212,2.8212,
+subject10,squat,squats1,descent,knee,right,knee_angle_r,5,4.2055,4.2055,
+subject10,squat,squats1,ascent,knee,left,knee_angle_l,5,12.1122,12.1122,
+subject10,squat,squats1,bottom,knee,left,knee_angle_l,5,2.5917,2.5917,
+subject10,squat,squats1,descent,knee,left,knee_angle_l,5,4.2803,4.2803,
+subject10,squat,squats1,ascent,ankle,right,ankle_angle_r,5,4.5127,4.5127,
+subject10,squat,squats1,bottom,ankle,right,ankle_angle_r,5,1.742,1.742,
+subject10,squat,squats1,descent,ankle,right,ankle_angle_r,5,2.1033,2.1033,
+subject10,squat,squats1,ascent,ankle,left,ankle_angle_l,5,4.5486,4.5486,
+subject10,squat,squats1,bottom,ankle,left,ankle_angle_l,5,2.4932,2.4932,
+subject10,squat,squats1,descent,ankle,left,ankle_angle_l,5,1.9068,1.9068,
+subject10,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,2.3178,2.3178,
+subject10,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,1.7812,1.7812,
+subject10,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,2.0245,2.0245,
+subject10,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,0.6496,0.6496,
+subject10,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,2.8332,2.8332,
+subject10,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,1.6098,1.6098,
+subject10,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,1.4551,1.4551,
+subject10,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,0.6429,0.6429,
+subject10,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,2.0901,2.0901,
+subject10,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,1.1898,1.1898,
+subject10,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,0.4207,0.4207,
+subject10,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.6761,0.6761,
+subject10,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,2.0981,2.0981,
+subject10,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,0.6487,0.6487,
+subject10,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,0.4086,0.4086,
+subject10,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.3833,0.3833,
+subject10,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,1.0581,1.0581,
+subject10,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,0.7329,0.7329,
+subject10,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,0.3892,0.3892,
+subject10,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,0.406,0.406,
+subject10,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,0.761,0.761,
+subject10,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,0.4472,0.4472,
+subject10,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,0.2088,0.2088,
+subject10,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,0.6167,0.6167,
+subject11,squat,squats1,ascent,hip,right,hip_flexion_r,5,4.4625,4.4625,
+subject11,squat,squats1,bottom,hip,right,hip_flexion_r,5,2.5967,2.5967,
+subject11,squat,squats1,descent,hip,right,hip_flexion_r,5,6.6257,6.6257,
+subject11,squat,squats1,ascent,hip,left,hip_flexion_l,5,4.1448,4.1448,
+subject11,squat,squats1,bottom,hip,left,hip_flexion_l,5,1.9677,1.9677,
+subject11,squat,squats1,descent,hip,left,hip_flexion_l,5,6.402,6.402,
+subject11,squat,squats1,ascent,knee,right,knee_angle_r,5,4.2416,4.2416,
+subject11,squat,squats1,bottom,knee,right,knee_angle_r,5,1.4485,1.4485,
+subject11,squat,squats1,descent,knee,right,knee_angle_r,5,5.736,5.736,
+subject11,squat,squats1,ascent,knee,left,knee_angle_l,5,4.6212,4.6212,
+subject11,squat,squats1,bottom,knee,left,knee_angle_l,5,1.1191,1.1191,
+subject11,squat,squats1,descent,knee,left,knee_angle_l,5,6.2807,6.2807,
+subject11,squat,squats1,ascent,ankle,right,ankle_angle_r,5,1.8775,1.8775,
+subject11,squat,squats1,bottom,ankle,right,ankle_angle_r,5,2.2823,2.2823,
+subject11,squat,squats1,descent,ankle,right,ankle_angle_r,5,2.4285,2.4285,
+subject11,squat,squats1,ascent,ankle,left,ankle_angle_l,5,2.0943,2.0943,
+subject11,squat,squats1,bottom,ankle,left,ankle_angle_l,5,1.3852,1.3852,
+subject11,squat,squats1,descent,ankle,left,ankle_angle_l,5,2.7361,2.7361,
+subject11,sit_to_stand,STS1,lowering,hip,right,hip_flexion_r,3,5.6682,5.6682,
+subject11,sit_to_stand,STS1,rising,hip,right,hip_flexion_r,4,1.8938,1.8938,
+subject11,sit_to_stand,STS1,sitting,hip,right,hip_flexion_r,4,4.4239,4.4239,
+subject11,sit_to_stand,STS1,standing,hip,right,hip_flexion_r,4,1.2684,1.2684,
+subject11,sit_to_stand,STS1,lowering,hip,left,hip_flexion_l,3,5.356,5.356,
+subject11,sit_to_stand,STS1,rising,hip,left,hip_flexion_l,4,1.8013,1.8013,
+subject11,sit_to_stand,STS1,sitting,hip,left,hip_flexion_l,4,4.6889,4.6889,
+subject11,sit_to_stand,STS1,standing,hip,left,hip_flexion_l,4,1.3307,1.3307,
+subject11,sit_to_stand,STS1,lowering,knee,right,knee_angle_r,3,3.4218,3.4218,
+subject11,sit_to_stand,STS1,rising,knee,right,knee_angle_r,4,0.8158,0.8158,
+subject11,sit_to_stand,STS1,sitting,knee,right,knee_angle_r,4,1.3364,1.3364,
+subject11,sit_to_stand,STS1,standing,knee,right,knee_angle_r,4,0.7089,0.7089,
+subject11,sit_to_stand,STS1,lowering,knee,left,knee_angle_l,3,3.5305,3.5305,
+subject11,sit_to_stand,STS1,rising,knee,left,knee_angle_l,4,1.1416,1.1416,
+subject11,sit_to_stand,STS1,sitting,knee,left,knee_angle_l,4,1.8159,1.8159,
+subject11,sit_to_stand,STS1,standing,knee,left,knee_angle_l,4,0.8225,0.8225,
+subject11,sit_to_stand,STS1,lowering,ankle,right,ankle_angle_r,3,1.3007,1.3007,
+subject11,sit_to_stand,STS1,rising,ankle,right,ankle_angle_r,4,0.8566,0.8566,
+subject11,sit_to_stand,STS1,sitting,ankle,right,ankle_angle_r,4,1.2275,1.2275,
+subject11,sit_to_stand,STS1,standing,ankle,right,ankle_angle_r,4,0.8027,0.8027,
+subject11,sit_to_stand,STS1,lowering,ankle,left,ankle_angle_l,3,1.7861,1.7861,
+subject11,sit_to_stand,STS1,rising,ankle,left,ankle_angle_l,4,1.362,1.362,
+subject11,sit_to_stand,STS1,sitting,ankle,left,ankle_angle_l,4,1.9607,1.9607,
+subject11,sit_to_stand,STS1,standing,ankle,left,ankle_angle_l,4,1.1012,1.1012,
+subject2,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject2,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject3,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,landing,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,landing,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,landing,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,landing,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject4,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject5,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject7,drop_jump,DJ2,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject8,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject9,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject10,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,flight,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,landing,hip,right,hip_flexion_r,0,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,rebound,hip,right,hip_flexion_r,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,flight,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,landing,hip,left,hip_flexion_l,0,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,rebound,hip,left,hip_flexion_l,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,flight,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,landing,knee,right,knee_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,rebound,knee,right,knee_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,flight,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,landing,knee,left,knee_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,rebound,knee,left,knee_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,flight,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,landing,ankle,right,ankle_angle_r,0,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,rebound,ankle,right,ankle_angle_r,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,flight,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,landing,ankle,left,ankle_angle_l,0,,,not estimated because fewer than two valid cycles were found
+subject11,drop_jump,DJ1,rebound,ankle,left,ankle_angle_l,1,,,not estimated because fewer than two valid cycles were found

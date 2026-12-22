@@ -1,66 +1,53 @@
-# Peso por calidad de reconstrucción en un squat markerless
+# Pose2Sim study of the OpenCap validation videos
 
-Piloto de un participante sobre [Pose2Sim](https://github.com/perfanalytics/pose2sim). Compara tres formas de pesar los marcadores en la cinemática inversa de OpenSim, en el seguimiento original y cuando se ocultan rodilla y tobillo en dos cámaras. La referencia es la cinemática inversa de los marcadores de laboratorio.
+This repository is a local checkout of [Pose2Sim](https://github.com/perfanalytics/pose2sim). The study in `Study1` estimates 3D lower-limb kinematics with Pose2Sim from the OpenCap laboratory validation videos and compares hip, knee, and ankle flexion with the marker-based reference.
 
-`static1` solo escala los modelos. Las métricas son de `squats1`.
+The protocol is [Study1/PROTOCOL.md](Study1/PROTOCOL.md). The original conference proposal is [Study1/ICCC_2027_proposal.md](Study1/ICCC_2027_proposal.md). The OpenCap paper is [Study1/OpenCap_validation_paper.pdf](Study1/OpenCap_validation_paper.pdf), and [Study1/OpenCap_dataset_notes.txt](Study1/OpenCap_dataset_notes.txt) is a short note on that public dataset. Pose2Sim's own manual is [docs/Pose2Sim.md](docs/Pose2Sim.md). The library remains under the BSD-3-Clause license.
 
-El manual de la librería Pose2Sim está en [docs/Pose2Sim.md](docs/Pose2Sim.md). Su código sigue bajo la licencia BSD-3-Clause.
+## What is analyzed
 
-## Resultado de este squat
+Nine participants who shared video (subject2–subject5 and subject7–subject11). subject6 has no videos. One normal, motion-capture-synchronized recording per person for the squat, sit-to-stand, drop vertical jump, and walking. Modified trials are not used. Each activity is triangulated with that participant and session's camera extrinsics. `static1` only scales the model.
 
-El peso por calidad no cambia el acuerdo con el mocap cuando el seguimiento está completo (delta RMSE medio +0.0001°). Con rodilla y tobillo ocultos en Cam0 y Cam2, el RMSE baja 0.31° de media frente a los pesos fijos. La cadera markerless queda unos 34° por encima de la referencia, con el mismo signo de flexión. Un solo squat no generaliza el método.
+Videos stay in `D:\Data\OpenCapValidation_Dataset`. The study links them; it does not copy them.
 
-El informe con tablas y figuras está en `Study1/results/squats1/squats1_report.pdf`.
+## How to run it
 
-## Cómo correrlo
-
-Abre una terminal nueva en este repositorio. El proyecto usa el Python de `Study1/.venv`, así que basta con `python`.
-
-```powershell
-python Study1/scripts/run_squats1_pilot.py
-```
-
-Eso prepara la sesión, estima la pose en la GPU, triangula, degrada el seguimiento, corre las seis cinemáticas inversas markerless, la referencia de marcadores y el PDF.
-
-Comandos sueltos:
-
-```powershell
-python Study1/scripts/compute_metrics.py
-python Study1/scripts/render_skeletons.py squats1
-python Study1/scripts/write_report.py
-```
-
-`render_skeletons.py` vuelve a estimar la pose y guarda `cam0_pose.mp4` … `cam4_pose.mp4` en `Study1/pose2sim_session/squats1/pose/`.
-
-En una ventana de PowerShell abierta fuera de Cursor:
+Open a terminal in this repository and activate the study environment. If another Python is used, the scripts switch to this environment before they import their packages:
 
 ```powershell
 .\Study1\.venv\Scripts\Activate.ps1
-python Study1/scripts/run_squats1_pilot.py
+python Study1/scripts/run_study.py
 ```
 
-## Dónde está cada cosa
+That prepares every linked session, runs pose estimation on the GPU when CUDA is available, writes one skeleton video per camera, scales the model, runs inverse kinematics, and writes metric CSVs in `Study1/results`. Publication-ready figures and tables (PDF, per `Study1/Results.md`) are written by `write_report.py` into `Study1/results/publication`, with a combined copy at `Study1/results/report.pdf`.
 
-El estudio no usa `Study1/Data`. Los videos de `static1` y `squats1` están copiados en `Study1/pose2sim_session/static1/videos` y `squats1/videos` (`cam0.avi` … `cam4.avi`). La calibración está en `Study1/pose2sim_session/calibration/`. Los marcadores de laboratorio están en `Study1/mocap/` y el modelo Lai en `Study1/model/`.
+A single participant and activity:
 
-| Ruta | Contenido |
+```powershell
+python Study1/scripts/run_study.py --subject subject2 --activity squat
+```
+
+Separate steps:
+
+```powershell
+python Study1/scripts/prepare_session.py
+python Study1/scripts/run_pose2sim.py --subject subject2 --activity squat
+python Study1/scripts/analyze_trials.py --subject subject2 --activity squat
+python Study1/scripts/write_report.py
+```
+
+Completed trials are skipped. Five-camera pose estimation is the long step.
+
+## Where the files go
+
+| Path | Contents |
 |---|---|
-| `Study1/scripts/` | Preparación, pose, pesos, degradación, métricas y PDF |
-| `Study1/pose2sim_session/` | Videos, calibración, JSON de pose, TRC 3D y modelo markerless escalado |
-| `Study1/mocap/` | `static1.trc` y `squats1.trc` |
-| `Study1/model/` | Modelo Lai usado como referencia |
-| `Study1/results/squats1/` | `.mot`, CSV, figuras y el PDF |
-| `Study1/.venv/` | Python del estudio. No se sube a GitHub |
-| `Pose2Sim/` | Código de la librería |
+| `Study1/scripts/` | Inventory, Pose2Sim runner, phase metrics, and the report |
+| `Study1/work/<subject>/session0/` | Session0 extrinsics, static trial, squat, sit-to-stand, and drop jump |
+| `Study1/work/<subject>/session1/` | Session1 extrinsics and the selected walking trial |
+| `Study1/results/` | Inventory, outcome CSVs, and `report.pdf` (combined manuscript package) |
+| `Study1/results/publication/` | Vector PDF figures and tables (Figures 1–4, Tables 1–2), plus 300 dpi PNG previews |
+| `Study1/Results.md` | Layout and caption plan for the conference figures and tables |
+| `Study1/.venv/` | Python environment for the study. It is not committed |
 
-Los videos, los TRC y los JSON no se suben: pesan demasiado y el `.gitignore` los excluye.
-
-## Regla de pesos
-
-Quedó fijada antes de mirar el error contra el mocap. Épsilon = 0.25.
-
-- Iguales: peso 1 en todos los marcadores HALPE de la cinemática inversa.
-- Fijos: pesos de `Pose2Sim/OpenSim_Setup/IK_Setup_Pose2Sim_Halpe26.xml`.
-- Calidad: el peso fijo se multiplica por `0.25 + 0.75 q`. `q` es la fracción de cámara-cuadros con confianza 2D de al menos 0.3.
-
-La degradación pone confianza 0 en rodilla y tobillo de Cam0 y Cam2, en todos los cuadros, y vuelve a triangular. Los pesos iguales y fijos no cambian de número; solo cambia el TRC. El modelo escalado es el mismo en las seis soluciones.
+Skeleton videos are `cam0_pose.mp4` through `cam4_pose.mp4` in each trial's `pose` folder.

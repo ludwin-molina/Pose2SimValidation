@@ -1,0 +1,5 @@
+[project]
+frame_range = "all"
+
+[filtering.butterworth]
+cut_off_frequency = 6.0

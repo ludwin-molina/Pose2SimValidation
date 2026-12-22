@@ -1,0 +1,26 @@
+subject,activity,trial,phase,coordinate,reason
+subject2,walking,walking1,,,right: no complete gait cycle was detected
+subject2,walking,walking1,,,left: no complete gait cycle was detected
+subject3,walking,walking1,,,right: no complete gait cycle was detected
+subject3,walking,walking1,,,left: no complete gait cycle was detected
+subject4,walking,walking1,,,right: no complete gait cycle was detected
+subject5,walking,walking1,,,right: no complete gait cycle was detected
+subject7,walking,walking1,,,right: no complete gait cycle was detected
+subject7,walking,walking1,,,left: no complete gait cycle was detected
+subject8,walking,walking1,,,right: no complete gait cycle was detected
+subject8,walking,walking1,,,left: no complete gait cycle was detected
+subject9,walking,walking1,,,right: no complete gait cycle was detected
+subject9,walking,walking1,,,left: no complete gait cycle was detected
+subject10,walking,walking1,,,right: no complete gait cycle was detected
+subject10,walking,walking1,,,left: no complete gait cycle was detected
+subject11,walking,walking2,,,right: no complete gait cycle was detected
+subject11,walking,walking2,,,left: no complete gait cycle was detected
+subject2,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject3,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject4,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject5,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject7,drop_jump,DJ2,,,within-person variability is not estimated for a single drop jump
+subject8,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject9,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject10,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump
+subject11,drop_jump,DJ1,,,within-person variability is not estimated for a single drop jump

@@ -1,152 +1,179 @@
-"""Build the Pose2Sim session for static1 (scaling) and squats1 (analysis)."""
+"""Build linked Pose2Sim projects and the recording inventory.
+
+Videos and calibration pickles stay in the OpenCap dataset. Each Pose2Sim
+input is a symlink, or a hard link when Windows refuses the symlink.
+"""
 
 from __future__ import annotations
 
-import json
-import shutil
-import struct
-from pathlib import Path
+import csv
+
+import study_python
+
+study_python.use_study_environment()
 
 import rtoml
 
-from pilot_common import (
+from study_common import (
+    ACTIVITIES,
     CAMERAS,
     DEMO_CONFIG,
+    EXCLUDED_SUBJECTS,
     RESULTS,
-    SESSION,
-    SUBJECT,
-    VIDEO_TRIALS,
-    dataset_calibration,
-    dataset_video,
+    SUBJECTS,
+    WORK,
+    calibration_source,
+    lai_model,
+    effective_butterworth_cutoff_hz,
+    link_file,
+    selected_trials,
+    session_folder,
+    video_source,
 )
 
 
-def avi_info(path: Path) -> tuple[int, int, int, float]:
-    data = path.read_bytes()[:4096]
-    index = data.find(b"avih")
-    if index < 0:
-        raise ValueError(f"No AVI header in {path}")
-    microseconds, _, _, _, frames, _, _, _, width, height = struct.unpack_from("<10I", data, index + 8)
-    fps = 1e6 / microseconds if microseconds else 0.0
-    return width, height, frames, fps
-
-
-def write_configs() -> None:
+def session_config() -> dict:
     config = rtoml.load(DEMO_CONFIG)
     config["project"]["frame_rate"] = 60
     config["project"]["frame_range"] = "all"
     config["project"]["multi_person"] = False
-    config["project"]["exclude_from_batch"] = ["squats1_degraded"]
+    config["project"]["participant_height"] = "auto"
+    config["project"]["participant_mass"] = 70.0
+    config["project"]["exclude_from_batch"] = []
     config["pose"]["pose_model"] = "Body_with_feet"
     config["pose"]["mode"] = "balanced"
-    config["pose"]["device"] = "CUDA"
     config["pose"]["backend"] = "onnxruntime"
-    config["pose"]["parallel_workers_pose"] = 5
+    config["pose"]["device"] = "CPU"
+    config["pose"]["parallel_workers_pose"] = 1
     config["pose"]["display_detection"] = False
-    config["pose"]["save_video"] = "none"
+    config["pose"]["save_video"] = "to_video"
     config["pose"]["blur_faces"] = False
     config["pose"]["overwrite_pose"] = False
+    config["pose"]["output_format"] = "openpose"
     config["synchronization"]["synchronization_gui"] = False
     config["synchronization"]["display_sync_plots"] = False
     config["synchronization"]["save_sync_plots"] = False
     config["calibration"]["calibration_type"] = "convert"
     config["calibration"]["convert"]["convert_from"] = "opencap"
     config["triangulation"]["make_c3d"] = False
+    config["triangulation"]["likelihood_threshold_triangulation"] = 0.3
+    config["triangulation"]["min_cameras_for_triangulation"] = 2
     config["filtering"]["display_figures"] = False
     config["filtering"]["save_filt_plots"] = False
     config["filtering"]["make_c3d"] = False
     config["filtering"]["filter"] = True
     config["filtering"]["type"] = "butterworth"
+    config["filtering"]["reject_outliers"] = True
     config["filtering"]["butterworth"]["cut_off_frequency"] = 6
     config["filtering"]["butterworth"]["order"] = 4
     config["kinematics"]["use_augmentation"] = False
-    config["kinematics"]["use_simple_model"] = True
+    config["kinematics"]["use_simple_model"] = False
     config["kinematics"]["filter_ik"] = False
     config["kinematics"]["make_bvh"] = False
     config["kinematics"]["remove_individual_scaling_setup"] = False
     config["kinematics"]["remove_individual_ik_setup"] = False
-    config["kinematics"]["large_hip_knee_angles"] = 45
     config["logging"]["use_custom_logging"] = False
-
-    SESSION.mkdir(parents=True, exist_ok=True)
-    rtoml.dump(config, SESSION / "Config.toml", pretty=True)
-
-    trial_config = {"project": {"frame_range": "all"}}
-    for trial in [*VIDEO_TRIALS, "squats1_degraded"]:
-        trial_dir = SESSION / trial
-        trial_dir.mkdir(parents=True, exist_ok=True)
-        rtoml.dump(trial_config, trial_dir / "Config.toml", pretty=True)
+    return config
 
 
-def stage_inputs() -> None:
-    """Copy the synchronized videos and calibration for the active subject.
+def write_project(subject: str, dataset_session: str, trials: list[dict]) -> None:
+    project = session_folder(subject, dataset_session)
+    project.mkdir(parents=True, exist_ok=True)
+    rtoml.dump(session_config(), project / "Config.toml", pretty=True)
 
-    subject2 already has its own copies. Other subjects are read from the
-    laboratory dataset and stored as real files inside the session.
-    """
-    if SUBJECT == "subject2":
-        return
-    for trial in VIDEO_TRIALS:
-        destination_dir = SESSION / trial / "videos"
-        destination_dir.mkdir(parents=True, exist_ok=True)
-        for index, camera in enumerate(CAMERAS):
-            source = dataset_video(SUBJECT, camera, trial)
-            destination = destination_dir / f"cam{index}.avi"
-            if not source.is_file():
-                raise FileNotFoundError(source)
-            if destination.is_file() and destination.stat().st_size == source.stat().st_size:
-                continue
-            shutil.copy2(source, destination)
-    calibration_dir = SESSION / "calibration"
-    calibration_dir.mkdir(parents=True, exist_ok=True)
+    calibration = project / "calibration"
+    calibration.mkdir(parents=True, exist_ok=True)
     for camera in CAMERAS:
-        source = dataset_calibration(SUBJECT, camera)
-        destination = calibration_dir / f"{camera}_cameraIntrinsicsExtrinsics.pickle"
-        if not source.is_file():
-            raise FileNotFoundError(source)
-        if destination.is_file() and destination.stat().st_size == source.stat().st_size:
+        source = calibration_source(subject, dataset_session, camera)
+        destination = calibration / f"{camera}_cameraIntrinsicsExtrinsics.pickle"
+        kind = link_file(source, destination)
+        print(f"{kind}: {destination.name} -> {source}")
+
+    model_dir = project / "model"
+    model_dir.mkdir(parents=True, exist_ok=True)
+    generic = lai_model(subject)
+    link_file(generic, model_dir / generic.name)
+
+    for row in trials:
+        if row["session"] != dataset_session or row["status"] != "selected":
             continue
-        shutil.copy2(source, destination)
+        trial = row["trial"]
+        trial_dir = project / trial
+        video_dir = trial_dir / "videos"
+        video_dir.mkdir(parents=True, exist_ok=True)
+        link_kind = ""
+        for index, camera in enumerate(CAMERAS):
+            source = video_source(subject, dataset_session, camera, trial)
+            link_kind = link_file(source, video_dir / f"cam{index}.avi")
+        row["link_kind"] = link_kind
+        sample_rate = float(row.get("fps") or 60)
+        cutoff_hz = effective_butterworth_cutoff_hz(float(row["cutoff_hz"]), sample_rate)
+        trial_config = {
+            "project": {"frame_range": "all"},
+            "filtering": {"butterworth": {"cut_off_frequency": cutoff_hz}},
+        }
+        rtoml.dump(trial_config, trial_dir / "Config.toml", pretty=True)
+        label = f"{cutoff_hz:g} Hz"
+        if cutoff_hz < float(row["cutoff_hz"]):
+            label = f"{label} (nominal {row['cutoff_hz']:g} Hz, capped below Nyquist at {sample_rate:g} fps)"
+        print(f"{subject} {dataset_session} {trial}: linked 5 cameras, filter {label}")
 
 
-def prepare() -> dict[str, int]:
-    stage_inputs()
-    write_configs()
-    calibration = SESSION / "calibration"
-    missing = [
-        calibration / f"{camera}_cameraIntrinsicsExtrinsics.pickle"
-        for camera in CAMERAS
-        if not (calibration / f"{camera}_cameraIntrinsicsExtrinsics.pickle").is_file()
-    ]
-    if missing:
-        raise FileNotFoundError(f"Calibration pickles are missing: {missing}")
-
-    frame_counts_by_trial = {}
-    for trial in VIDEO_TRIALS:
-        video_dir = SESSION / trial / "videos"
-        if video_dir.is_junction():
-            raise RuntimeError(f"{video_dir} is a shortcut. Copy the trial videos into that folder.")
-        frame_counts = []
-        for index in range(len(CAMERAS)):
-            source = video_dir / f"cam{index}.avi"
-            if not source.is_file():
-                raise FileNotFoundError(source)
-            width, height, frames, fps = avi_info(source)
-            if (width, height) != (720, 1280):
-                raise RuntimeError(f"{source} is {width}x{height}, expected 720x1280")
-            if abs(fps - 60) > 0.1:
-                raise RuntimeError(f"{source} is {fps:.3f} fps, expected 60")
-            frame_counts.append(frames)
-        if len(set(frame_counts)) != 1:
-            raise RuntimeError(f"{trial} cameras do not share a frame count: {frame_counts}")
-        frame_counts_by_trial[trial] = frame_counts[0]
-        print(f"{trial}: {frame_counts[0]} frames, 720x1280, 60 fps, 5 cameras")
+def write_inventory(rows: list[dict]) -> None:
     RESULTS.mkdir(parents=True, exist_ok=True)
-    (RESULTS / "video_frames.json").write_text(
-        json.dumps(frame_counts_by_trial, indent=2),
-        encoding="utf-8",
-    )
-    return frame_counts_by_trial
+    path = RESULTS / "inventory.csv"
+    fieldnames = [
+        "subject",
+        "activity",
+        "session",
+        "trial",
+        "status",
+        "reason",
+        "frames",
+        "fps",
+        "width",
+        "height",
+        "cutoff_hz",
+        "link_kind",
+        "extrinsics",
+        "reference_mot",
+    ]
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"Inventory written to {path}")
+
+
+def prepare() -> list[dict]:
+    rows = []
+    for subject, reason in EXCLUDED_SUBJECTS.items():
+        rows.append(
+            {
+                "subject": subject,
+                "activity": "",
+                "session": "",
+                "trial": "",
+                "status": "excluded",
+                "reason": reason,
+                "frames": "",
+                "fps": "",
+                "width": "",
+                "height": "",
+                "cutoff_hz": "",
+                "link_kind": "",
+                "extrinsics": "",
+                "reference_mot": "",
+            }
+        )
+    WORK.mkdir(parents=True, exist_ok=True)
+    for subject in SUBJECTS:
+        subject_rows = selected_trials(subject)
+        rows.extend(subject_rows)
+        write_project(subject, "Session0", subject_rows)
+        write_project(subject, "Session1", subject_rows)
+    write_inventory(rows)
+    return rows
 
 
 if __name__ == "__main__":
