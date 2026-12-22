@@ -35,3 +35,14 @@ Data/*
 !Data/README.md
 data/*
 !data/README.md
+Study2/Cmpl/Test 1/videos/cam01.mp4
+Study2/Cmpl/Test 1/videos/cam02.mp4
+Study2/Cmpl/Test 1/videos/cam03.mp4
+Study2/Cmpl/Test 1/videos/cam04.mp4
+Study2/Cmpl/Test 1/calibration/intrinsics/int_cam01_img/cam01.MP4
+Study2/Cmpl/Test 1/calibration/intrinsics/int_cam02_img/cam02.MP4
+Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam01_img/cam01_ext.MP4
+Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam02_img/cam02_ext.MP4
+Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam03_img/cam03_ext.mp4
+Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam04_img/cam04_ext.MP4
+Study2/Cmpl/Test 1/calibration/intrinsics/int_cam04_img/cam04.MP4
