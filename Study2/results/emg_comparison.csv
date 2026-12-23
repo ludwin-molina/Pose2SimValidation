@@ -1,0 +1,5 @@
+muscle,model_control,pearson_r,rmse,peak_timing_error_s
+vastus_medialis,vas_med_r,0.2236,0.2325,-6.8443
+vastus_lateralis,vas_lat_r,0.1524,0.2457,0.3297
+rectus_femoris,rect_fem_r,0.1677,0.3648,6.6832
+biceps_femoris,bifemlh_r,0.3614,0.2549,-0.3633

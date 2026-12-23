@@ -35,26 +35,16 @@ Data/*
 !Data/README.md
 data/*
 !data/README.md
-Study2/Cmpl/Test 1/videos/cam01.mp4
-Study2/Cmpl/Test 1/videos/cam02.mp4
-Study2/Cmpl/Test 1/videos/cam03.mp4
-Study2/Cmpl/Test 1/videos/cam04.mp4
-Study2/Cmpl/Test 1/calibration/intrinsics/int_cam01_img/cam01.MP4
-Study2/Cmpl/Test 1/calibration/intrinsics/int_cam02_img/cam02.MP4
-Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam01_img/cam01_ext.MP4
-Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam02_img/cam02_ext.MP4
-Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam03_img/cam03_ext.mp4
-Study2/Cmpl/Test 1/calibration/extrinsics/ext_cam04_img/cam04_ext.MP4
-Study2/Cmpl/Test 1/calibration/intrinsics/int_cam04_img/cam04.MP4
-Study2/Cmpl/Scaling/calibration/extrinsics/ext_cam01/Cam01_Static_Calibration.MP4
-Study2/Cmpl/Scaling/calibration/extrinsics/ext_cam02/Cam02_Static_Calibration.MP4
-Study2/Cmpl/Scaling/calibration/extrinsics/ext_cam03/Cam03_Static_Calibration.mp4
-Study2/Cmpl/Scaling/calibration/extrinsics/ext_cam04/Cam04_Static_Calibration.MP4
-Study2/Cmpl/Scaling/calibration/intrinsics/int_cam01/Cam01_Intrinsic_Parameter.MP4
-Study2/Cmpl/Scaling/videos/cam01.mp4
-Study2/Cmpl/Scaling/videos/cam02.mp4
-Study2/Cmpl/Scaling/videos/cam03.mp4
-Study2/Cmpl/Scaling/videos/cam04.mp4
-Study2/Cmpl/Scaling/calibration/intrinsics/int_cam03/Cam03_Intrinsic_Parameter.mp4
-Study2/Cmpl/Scaling/calibration/intrinsics/int_cam02/Cam02_Intrinsic_Parameter.MP4
-Study2/Cmpl/Scaling/calibration/intrinsics/int_cam04/Cam04_Intrinsic_Parameters.MP4
+Study2/.venv/
+Study2/Data/*
+!Study2/Data/README.md
+Study2/work/*
+!Study2/work/.gitkeep
+Study2/results/skeleton/
+Study2/**/*.asv
+Study2/**/.vs/
+Study2/**/delete_this_to_stop_optimization__*.txt
+Study2/**/*.mp4
+Study2/**/*.MP4
+Study2/**/*.osim
+!Study2/opensim/gait2392.osim

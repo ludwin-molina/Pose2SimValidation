@@ -1,0 +1,9 @@
+emg_offset_s=50.500000
+alignment_score=0.596138
+second_score=0.566873
+video_start_s=0.000000
+video_end_s=33.666667
+emg_sampling_hz=2000.000
+knee_peak_times_s=5.733,12.100,20.000,26.933
+The overlapping window is the 33.7 s video trial.
+EMG outside that window is excluded.

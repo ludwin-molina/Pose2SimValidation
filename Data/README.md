@@ -1,6 +1,6 @@
 # Study1 data
 
-This folder holds the input files for Study1. Each study in this repository uses its own data folder. Study1 reads `Data` unless a local `data_root.local` file points somewhere else.
+This folder holds the input files for Study1. Study1 reads `Data` unless a local `data_root.local` file points somewhere else. Study2 keeps its own raw recordings in `Study2/Data`, as described in [Study2/Data/README.md](../Study2/Data/README.md).
 
 The analysis needs the OpenCap laboratory validation dataset (Uhlrich et al., 2023), with RGB videos. Place the participant folders directly in `Data`:
 
